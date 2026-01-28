@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Answer 1 – E-Commerce Comparison</title>
+
+  <style>
+    *{
+      box-sizing: border-box;
+    }
+
+    body{
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: linear-gradient(to right, #74b9ff, #a29bfe);
+    }
+
+    .container{
+      max-width: 1200px;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 22px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    }
+
+    h1{
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 30px;
+    }
+
+    h2{
+      color: #6c5ce7;
+      margin-bottom: 15px;
+    }
+
+    /* Company cards */
+    .cards{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .card{
+      padding: 20px;
+      border-radius: 18px;
+      color: #2d3436;
+      background: #f7f8ff;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+      transition: transform 0.2s;
+    }
+
+    .card:hover{
+      transform: translateY(-5px);
+    }
+
+    .card h3{
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .amazon{ border-left: 6px solid #ff9900; }
+    .flipkart{ border-left: 6px solid #2874f0; }
+    .meesho{ border-left: 6px solid #e84393; }
+    .snapdeal{ border-left: 6px solid #2ecc71; }
+
+    .card p{
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+
+    /* Table */
+    .table-container{
+      overflow-x: auto;
+      margin-top: 20px;
+    }
+
+    table{
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 800px;
+    }
+
+    th{
+      background: linear-gradient(to right, #6c5ce7, #8e44ad);
+      color: white;
+      padding: 12px;
+      font-size: 15px;
+    }
+
+    td{
+      padding: 12px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    tr:nth-child(even){
+      background: #f3f4ff;
+    }
+
+    tr:hover{
+      background: #e1e8ff;
+    }
+
+    /* Back button */
+    .back{
+      display: inline-block;
+      margin-top: 30px;
+      text-decoration: none;
+      background: linear-gradient(to right, #6c5ce7, #8e44ad);
+      color: white;
+      padding: 12px 26px;
+      border-radius: 25px;
+      font-size: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .back:hover{
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    }
+
+    /* Mobile */
+    @media (max-width: 600px){
+      h1{
+        font-size: 20px;
+      }
+      .container{
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Comparison of Existing E-Commerce Platforms</h1>
+
+    <h2>Company Overview</h2>
+
+    <div class="cards">
+
+      <div class="card amazon">
+        <h3>Amazon</h3>
+        <p>
+          Amazon is a global e-commerce leader offering a wide range of products such as
+          electronics, fashion, groceries, and digital services. It follows both B2C and B2B
+          models and uses advanced digital marketing strategies like personalized ads,
+          email marketing, and Prime membership benefits.
+        </p>
+      </div>
+
+      <div class="card flipkart">
+        <h3>Flipkart</h3>
+        <p>
+          Flipkart is one of India’s largest e-commerce platforms focusing mainly on Indian
+          customers. It is well-known for its festival sales, strong logistics network, and
+          effective influencer marketing strategies.
+        </p>
+      </div>
+
+      <div class="card meesho">
+        <h3>Meesho</h3>
+        <p>
+          Meesho operates on a social commerce model and enables small sellers to sell
+          products through social media platforms. It supports rural entrepreneurs and
+          promotes affordable products using reseller-based marketing.
+        </p>
+      </div>
+
+      <div class="card snapdeal">
+        <h3>Snapdeal</h3>
+        <p>
+          Snapdeal focuses on value-for-money products and targets price-sensitive customers.
+          Its marketing strategies mainly include discount campaigns and email promotions.
+        </p>
+      </div>
+
+    </div>
+
+    <h2>Comparison Table</h2>
+
+    <div class="table-container">
+      <table>
+        <tr>
+          <th>Platform</th>
+          <th>Business Model</th>
+          <th>Product Range</th>
+          <th>Marketing Strategy</th>
+          <th>Target Users</th>
+          <th>Performance</th>
+        </tr>
+
+        <tr>
+          <td>Amazon</td>
+          <td>B2C & B2B</td>
+          <td>Very Wide</td>
+          <td>SEO, Ads, Email Marketing</td>
+          <td>Global customers</td>
+          <td>Excellent</td>
+        </tr>
+
+        <tr>
+          <td>Flipkart</td>
+          <td>B2C</td>
+          <td>Wide</td>
+          <td>Festival Sales, Influencers</td>
+          <td>Indian customers</td>
+          <td>Very Good</td>
+        </tr>
+
+        <tr>
+          <td>Meesho</td>
+          <td>Social Commerce</td>
+          <td>Limited</td>
+          <td>Social Media Promotion</td>
+          <td>Small sellers</td>
+          <td>Growing</td>
+        </tr>
+
+        <tr>
+          <td>Snapdeal</td>
+          <td>B2C</td>
+          <td>Moderate</td>
+          <td>Discount Campaigns</td>
+          <td>Budget users</td>
+          <td>Moderate</td>
+        </tr>
+      </table>
+    </div>
+    <h2 style="margin-top:30px;color:#6c5ce7;">Overall Performance Analysis</h2>
+
+<p style="font-size:15px;line-height:1.8;text-align:justify;">
+The overall performance of e-commerce platforms is evaluated based on factors such as
+customer reach, digital marketing effectiveness, logistics support, and revenue growth.
+Amazon leads with its global presence and advanced marketing strategies. Flipkart performs
+very well in the Indian market due to its strong logistics and festival-based promotions.
+Meesho shows rapid growth by empowering small sellers through social commerce, while
+Snapdeal maintains moderate performance by focusing on price-sensitive customers.
+</p>
+
+
+    <a class="back" href="index.html">⬅ Back to Questions</a>
+  </div>
+
+</body>
+</html>
